@@ -37,7 +37,7 @@
     "d3": "^7.9.2",
     "i18n-iso-countries": "^7.14.0",
     "json-schema-to-typescript": "^16.0.0",
-    "lucide-react": "^1.83.0",
+    "lucide-react": "^1.85.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
